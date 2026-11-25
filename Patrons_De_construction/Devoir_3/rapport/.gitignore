@@ -1,0 +1,3 @@
+generer_rapport.py
+*.pdf
+__pycache__/
