@@ -9,7 +9,10 @@ Master 1 SIGL, Université de Yaoundé 1.
 
 | Devoir | Thème | Dossier |
 |--------|-------|---------|
-| Patrons de construction | Patrons de construction : Factory (Factory Method et Factory) | [Patrons de construction](./Patrons_De_construction/Devoir_1/) |
+| Devoir 1 | Factory & Factory Method | [Devoir 1](./Patrons_De_construction/Devoir_1/) |
+| Devoir 2 | Abstract Factory | [Devoir 2](./Patrons_De_construction/Devoir_2/) |
+| Devoir 3 | Singleton | [Devoir 3](./Patrons_De_construction/Devoir_3/) |
+| Devoir 4 | Builder (Monteur) | [Devoir 4](./Patrons_De_construction/Devoir_4/) |
 
 D'autres devoirs seront ajoutés au fil du cours, chacun dans son propre dossier.
 
