@@ -1,5 +1,6 @@
 /build/
 *.class
 generer_rapport_dev1.py
+generer_rapport_dev2.py
 out/
 __pycache__/

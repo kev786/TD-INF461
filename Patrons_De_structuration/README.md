@@ -19,6 +19,8 @@ Composite permet de représenter des hiérarchies en traitant uniformément les
 - [Rapport combiné](./generer_rapport_dev1.py) : script qui génère le PDF
   Adapter et Composite avec l'exercice sur le système de fichiers.
 - PDF généré : `dev1-patron_De_Structuration-KOUAWA_BOUDA_RYAN_KEVIN_23U2557.pdf`.
+- [Générateur du rapport Dev2](./generer_rapport_dev2.py) : script qui génère le
+  PDF Decorator et Bridge.
 
 ## Rapport combiné
 
